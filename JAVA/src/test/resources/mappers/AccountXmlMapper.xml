@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.dbmodule.orm.mybatis.MyBatisIntegrationTest$AccountXmlMapper">
+
+    <select id="selectDialectTag" resultType="string" databaseId="h2">
+        SELECT 'FROM_H2_XML'
+    </select>
+
+    <select id="selectDialectTag" resultType="string" databaseId="sqlite">
+        SELECT 'FROM_SQLITE_XML'
+    </select>
+
+    <select id="findById" parameterType="long" resultType="com.dbmodule.orm.mybatis.MyBatisIntegrationTest$AccountDto">
+        SELECT id, owner_name, balance FROM accounts WHERE id = #{id}
+    </select>
+
+</mapper>

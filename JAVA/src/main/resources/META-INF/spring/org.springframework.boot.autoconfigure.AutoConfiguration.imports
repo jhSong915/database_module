@@ -1,0 +1,3 @@
+com.dbmodule.autoconfigure.DatabaseModuleDataSourceAutoConfiguration
+com.dbmodule.autoconfigure.DatabaseModuleMongoAutoConfiguration
+com.dbmodule.autoconfigure.DatabaseModuleAutoConfiguration
