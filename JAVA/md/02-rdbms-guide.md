@@ -58,7 +58,7 @@ Integer count = db.scalar("SELECT COUNT(*) FROM users", Integer.class);
 
 ---
 
-## 3. DB 방언별 자동 페이징 & 다중 SELECT
+## 3. DB별 자동 페이징 & 다중 SELECT
 
 ### 페이징 (`queryPage` / `queryPageForList`)
 
